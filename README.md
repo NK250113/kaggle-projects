@@ -6,15 +6,15 @@ Kaggleのコンペティションやデータ分析の学習用リポジトリ�
 
 | 名前 | コンペ | 状態 |
 | -- | -- | -- |
-| Titanic | Titanic - Machine Learning from Disaster | 未完 |
+| [Titanic](./titanic/README.md) | Titanic - Machine Learning from Disaster | 未着手 |
 
 
 ## 実行環境
-OS: Windows
-Python: 3.12
-Package manager: uv
-Editor: VS Code
-Version control: Git
+- OS: Windows
+- Python: 3.12
+- Package manager: uv
+- Editor: VS Code
+- Version control: Git
 
 ### ディレクトリ構成
 ```text
@@ -36,6 +36,6 @@ kaggle-projects/
 4. Gitで変更履歴を管理
 
 ## その他
-各コンペの環境は独立して管理する。
-データセットや大容量ファイルはGit管理対象外とする。
-実験結果はNotebookやCSVに記録する。
+- 各コンペの環境は独立して管理する。
+- データセットや大容量ファイルはGit管理対象外とする。
+- 実験結果はNotebookやCSVに記録する。
