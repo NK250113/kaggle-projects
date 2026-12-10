@@ -12,9 +12,9 @@ Kaggleのコンペティションやデータ分析の学習用リポジトリ�
 ## 実行環境
 - OS: Windows
 - Python: 3.12
-- Package manager: uv
-- Editor: VS Code
-- Version control: Git
+- パッケージ管理: uv
+- エディタ: VS Code
+- バージョン管理: Git
 
 ### ディレクトリ構成
 ```text
