@@ -24,5 +24,9 @@ Thumbs.db
 # データ
 data/
 
+# 提出物
+submission.csv
+submission_*.csv
+
 # 個人用メモ
 *_memo.md
