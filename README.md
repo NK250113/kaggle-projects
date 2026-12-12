@@ -22,7 +22,6 @@ kaggle-projects/
 ├── 各コンペ/
 │   ├── notebooks/
 │   │   └── ?.ipynb
-│   ├── (data/)
 │   │
 │   ├── pyproject.toml
 │   └── uv.lock
