@@ -4,10 +4,9 @@ Kaggleのコンペティションやデータ分析の学習用リポジトリ�
 
 ## Projects
 
-| 名前 | コンペ | 状態 |
+| コンペ | 内容 | 結果 |
 | -- | -- | -- |
-| [Titanic](./titanic/README.md) | Titanic - Machine Learning from Disaster | 未着手 |
-
+| [Titanic](./titanic/README.md) | 乗員が生存するかを分類 | ─ |
 
 ## 実行環境
 - OS: Windows
